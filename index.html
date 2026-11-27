@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web Development Project</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: #102a43;
+            color: white;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(135deg, #102a43, #2563eb);
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .hero a {
+            display: inline-block;
+            margin-top: 30px;
+            background: #38bdf8;
+            color: #102a43;
+            padding: 14px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .projects {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .projects h2 {
+            margin-bottom: 35px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+            color: #2563eb;
+        }
+
+        .card p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #102a43;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        footer {
+            background: #102a43;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav a {
+                margin: 8px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h2>My Website</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Welcome to My Website!</h1>
+
+        <p>
+            Welcome to my Web Development Project.
+            Explore my work, view my projects and discover
+            what I have created using HTML, CSS and JavaScript.
+        </p>
+
+        <a href="#projects">Explore My Projects</a>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>My Projects</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>My CV</h3>
+                <p>View my curriculum vitae and personal profile.</p>
+                <a href="CV.html">View CV</a>
+            </div>
+
+            <div class="card">
+                <h3>Bootstrap Project</h3>
+                <p>Explore my Bootstrap web development work.</p>
+                <a href="boostrap.html">View Project</a>
+            </div>
+
+            <div class="card">
+                <h3>Calculator</h3>
+                <p>Try my calculator built using web technologies.</p>
+                <a href="calc.html">Open Calculator</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="projects" id="about">
+        <h2>About This Project</h2>
+        <p>
+            This website showcases my practical skills in
+            HTML, CSS and JavaScript.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 My Web Development Project. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
